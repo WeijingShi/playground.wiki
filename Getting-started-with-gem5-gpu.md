@@ -1,12 +1,12 @@
-Official [site](https://gem5-gpu.cs.wisc.edu/wiki/Main_Page) offers a real good Getting [Started page](https://gem5-gpu.cs.wisc.edu/wiki/start).
+First the official [site](https://gem5-gpu.cs.wisc.edu/wiki/Main_Page) offers a real good Getting [Started page](https://gem5-gpu.cs.wisc.edu/wiki/start). If you haven't seen it already, go and take a look.
 
 Here I just want to log some of my experience.
 
-Objective: Running gem5-gpu on Ubuntu without cuda GPU device
+**Objective:** Running gem5-gpu on Ubuntu without cuda GPU device
 
-OS: Ubuntu 14.04 (Ubuntu 16.04 caused some headache)
+**OS:** Ubuntu 14.04 (Ubuntu 16.04 caused some headache)
 
-1. Install CUDA. 
+**1. Install CUDA.** 
 
 According the [sheet](https://docs.google.com/spreadsheets/d/1dPpw6M7U71SIo94wOY9axlAA6FCt4_I76NW2foZsfi4/edit#gid=3) provided by gem5-gpu team. So far, only CUDA 3.1 or [3.2](https://developer.nvidia.com/cuda-toolkit-32-downloads) is supported. 
 
@@ -42,6 +42,8 @@ Specify the compilers for nvcc (credits goes to [Nicu Stiurca](http://stackoverf
     $sudo ln -s /usr/bin/gcc-4.4 /usr/local/cuda/bin/gcc
     $sudo ln -s /usr/bin/g++-4.4 /usr/local/cuda/bin/g++
 
+**Install gem5-gpu**
+
 Before you start to build gem5-gpu, here are some dependencies you may want deal with (credit goes to [DeepSidhu1313](http://askubuntu.com/questions/350475/how-can-i-install-gem5) ):
 
     $sudo apt-get install swig gcc m4 python python-dev libgoogle-perftools-dev  g++  scons  mercurial  zlib1g-dev protobuf-compiler libprotobuf-dev
@@ -54,6 +56,9 @@ And enable mercurial's extension and username, you can do it by edit /etc/mercur
     username = XXXX <XXX@XXX.XX>
 
 Now, go ahead and build gem5-gpu following the steps [here](https://gem5-gpu.cs.wisc.edu/wiki/start).
+
+**Try a benchmark**
+
 
 You may also want to test it out by a benchmark, following the steps [here](https://gem5-gpu.cs.wisc.edu/wiki/benchmarks). 
 
