@@ -20,7 +20,18 @@ Set environment (use default CUDA install path /usr/local/) :
     $export PATH=$PATH:$CUDAHOME/bin
     $export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$CUDAHOME/lib64:$CUDAHOME/lib
 
-Install GPU Computing SDK (use default install path ~/):
+CUDA 3.2 works well with gcc-4.4 but Ubuntu 14.04 has gcc-4.8 by default. So let's install gcc-4.4
+
+    $sudo apt-get gcc-4.4 g++-4.4
+
+Specify the compilers for nvcc (credits goes to [Nicu Stiurca](http://stackoverflow.com/questions/6622454/cuda-incompatible-with-my-gcc-version) ):
+
+    $sudo ln -s /usr/bin/gcc-4.4 /usr/local/cuda/bin/gcc
+    $sudo ln -s /usr/bin/g++-4.4 /usr/local/cuda/bin/g++
+
+**2.Install SDK**
+
+Install SDK (use default install path ~/):
 
     $sh gpucomputingsdk_3.2.16_linux.run
     $NVIDIA_CUDA_SDK_LOCATION=~/NVIDIA_GPU_Computing_SDK/C
@@ -33,14 +44,6 @@ Build SDK (only libcutil.so):
 
 A complete build requires some library comes from driver such as libcuda.a. Since we don't have CUDA device here, we don't install the driver. It is OK. We just build libcutil.so which is all we need. 
 
-CUDA 3.2 works well with gcc-4.4 but Ubuntu 14.04 has gcc-4.8 by default. So let's install gcc-4.4
-
-    $sudo apt-get gcc-4.4 g++-4.4
-
-Specify the compilers for nvcc (credits goes to [Nicu Stiurca](http://stackoverflow.com/questions/6622454/cuda-incompatible-with-my-gcc-version) ):
-
-    $sudo ln -s /usr/bin/gcc-4.4 /usr/local/cuda/bin/gcc
-    $sudo ln -s /usr/bin/g++-4.4 /usr/local/cuda/bin/g++
 
 **Install gem5-gpu**
 
