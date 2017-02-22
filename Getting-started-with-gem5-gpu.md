@@ -14,7 +14,7 @@ Both  CUDA Toolkit and GPU Computing SDK are needed. You can download them [here
 
     $sudo sh cudatoolkit_3.2.16_linux_64_ubuntu10.04.run
 
-Setting environment (use default CUDA install path /usr/local/) :
+Set environment (use default CUDA install path /usr/local/) :
 
     $export CUDAHOME=/usr/local/cuda
     $export PATH=$PATH:$CUDAHOME/bin
