@@ -2,9 +2,9 @@ First the official [site](https://gem5-gpu.cs.wisc.edu/wiki/Main_Page) offers a 
 
 Here I just want to log some of my experience.
 
-**Objective:** Running gem5-gpu on Ubuntu without cuda GPU device
+**Objective: Running gem5-gpu on Ubuntu without cuda GPU device**
 
-**OS:** Ubuntu 14.04 (Ubuntu 16.04 caused some headache)
+**OS: Ubuntu 14.04** (Ubuntu 16.04 caused some headaches and I am lazy)
 
 **1. Install CUDA.** 
 
