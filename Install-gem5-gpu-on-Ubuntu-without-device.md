@@ -70,4 +70,4 @@ You may also want to test it out by a benchmark, following the steps [here](http
 Trouble shooting:
 If your benchmark aborts showing something like "fatal: syscall unimplemented". It could be a known [issue](https://groups.google.com/forum/#!searchin/gem5-gpu-dev/syscall$20gettid%7Csort:relevance/gem5-gpu-dev/CkeXDolt9wA/ANEW58lsEAAJ) and use full path to the benchmark binary could solve the problem. 
 
-Good luck and Have fun :D
+**Good luck and Have fun :D**
