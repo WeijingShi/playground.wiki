@@ -31,18 +31,20 @@ Specify the compilers for nvcc (credits goes to [Nicu Stiurca](http://stackoverf
 
 **2.Install SDK**
 
-Install SDK (use default install path ~/):
+Download Gpu computing sdk example [here](https://developer.nvidia.com/cuda-toolkit-32-downloads). Install it (use default install path ~/):
 
     $sh gpucomputingsdk_3.2.16_linux.run
     $NVIDIA_CUDA_SDK_LOCATION=~/NVIDIA_GPU_Computing_SDK/C
 
-Build SDK (only libcutil.so):
+**Build SDK (only libcutil.so):**
+
+A complete build requires some library comes from driver such as libcuda.a. Since we don't have CUDA device here, we don't install the driver. It is OK. We just build libcutil.so which is all we need.
 
     $sudo apt-get install freeglut3-dev libxi-dev
     $cd ~/NVIDIA_GPU_Computing_SDK/C
     $make lib/libcutil.so
 
-A complete build requires some library comes from driver such as libcuda.a. Since we don't have CUDA device here, we don't install the driver. It is OK. We just build libcutil.so which is all we need. 
+ 
 
 
 **Install gem5-gpu**
