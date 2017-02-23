@@ -10,7 +10,7 @@ Here I just want to log some of my experience.
 
 According the [sheet](https://docs.google.com/spreadsheets/d/1dPpw6M7U71SIo94wOY9axlAA6FCt4_I76NW2foZsfi4/edit#gid=3) provided by gem5-gpu team. So far, only CUDA 3.1 or [3.2](https://developer.nvidia.com/cuda-toolkit-32-downloads) is supported. 
 
-Both  CUDA Toolkit and GPU Computing SDK are needed. You can download them [here](https://developer.nvidia.com/cuda-toolkit-32-downloads). Install CUDA Toolkit:
+Both  CUDA Toolkit and GPU Computing SDK are needed. You can download them [here](https://developer.nvidia.com/cuda-toolkit-32-downloads). Once you download CUDA Toolkit let's install it:
 
     $sudo sh cudatoolkit_3.2.16_linux_64_ubuntu10.04.run
 
