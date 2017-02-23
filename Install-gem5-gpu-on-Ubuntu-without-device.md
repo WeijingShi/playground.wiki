@@ -1,4 +1,4 @@
-First the official [site](https://gem5-gpu.cs.wisc.edu/wiki/Main_Page) offers a real good Getting [Started page](https://gem5-gpu.cs.wisc.edu/wiki/start). If you haven't seen it already, go and take a look.
+First the official [site](https://gem5-gpu.cs.wisc.edu/wiki/Main_Page) offers a real good Getting [Started page](https://gem5-gpu.cs.wisc.edu/wiki/start). If you haven't seen it already, check it out.
 
 Here I just want to log some of my experience.
 
