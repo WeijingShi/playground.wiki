@@ -54,10 +54,15 @@ Before you start to build gem5-gpu, here are some dependencies you may want deal
 
     $sudo apt-get install swig gcc m4 python python-dev libgoogle-perftools-dev  g++  scons  mercurial  zlib1g-dev protobuf-compiler libprotobuf-dev
 
-And enable mercurial's extension and username, you can do it by edit /etc/mercurial/hgrc, add lines:
+And enable mercurial's extension and username, you can do it by edit:
+
+    sudo gedit /etc/mercurial/hgrc
+
+Add lines and save :
 
     [extensions]
     mq =
+
     [ui]
     username = XXXX <XXX@XXX.XX>
 
