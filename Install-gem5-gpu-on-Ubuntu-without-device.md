@@ -22,7 +22,7 @@ Set environment (use default CUDA install path /usr/local/) :
 
 CUDA 3.2 works well with gcc-4.4 but Ubuntu 14.04 has gcc-4.8 by default. So let's install gcc-4.4
 
-    $sudo apt-get gcc-4.4 g++-4.4
+    $sudo apt-get install gcc-4.4 g++-4.4
 
 Specify the compilers for nvcc (credits goes to [Nicu Stiurca](http://stackoverflow.com/questions/6622454/cuda-incompatible-with-my-gcc-version) ):
 
