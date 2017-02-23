@@ -34,7 +34,7 @@ Specify the compilers for nvcc (credits goes to [Nicu Stiurca](http://stackoverf
 Download Gpu computing sdk example [here](https://developer.nvidia.com/cuda-toolkit-32-downloads). Install it (use default install path ~/):
 
     $sh gpucomputingsdk_3.2.16_linux.run
-    $NVIDIA_CUDA_SDK_LOCATION=~/NVIDIA_GPU_Computing_SDK/C
+    $export NVIDIA_CUDA_SDK_LOCATION=~/NVIDIA_GPU_Computing_SDK/C
 
 **Build SDK (only libcutil.so):**
 
